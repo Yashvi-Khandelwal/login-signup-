@@ -1,0 +1,54 @@
+/* Main Form Container */
+.formContainer {
+    width: 85%; /* Keep your width */
+    max-width: 400px; /* Safety: Don't let it get too wide on large screens */
+    margin: 0 auto; /* Center horizontally */
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    /* 'gap' is the modern way to space flex items. 
+       This puts 16px between Inputs, Buttons, etc automatically. */
+    gap: 16px; 
+}
+
+/* Forgot Password Wrapper */
+.forgot-password-wrapper {
+    display: flex;
+    justify-content: flex-end; /* Pushes link to the right */
+    margin-top: -8px; /* Pull it slightly closer to password field */
+    margin-bottom: 4px;
+}
+
+/* General Link Styling (Reusable) */
+.auth-link {
+    color: #007bff; /* Standard Link Blue */
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s ease;
+}
+
+.auth-link:hover {
+    color: #0056b3; /* Darker blue on hover */
+    text-decoration: underline;
+}
+
+.bold-link {
+    font-weight: 600; /* For 'Sign Up' to make it pop */
+}
+
+/* Signup Footer Area */
+.signup-footer {
+    margin-top: 10px;
+    text-align: center; /* Centers the "New User?" text */
+}
+
+.signup-text {
+    font-size: 14px;
+    color: #666; /* Softer gray for non-link text */
+    margin: 0;
+}
+
+/* Button Spacing fix (Optional, if your Button component doesn't have width) */
+.primary-btn {
+    width: 100%;
+}
